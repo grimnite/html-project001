@@ -1,0 +1,2 @@
+git config --global user.name "grimnite"
+git config --global user.email "eoluwatomisin833@gmail.com"
